@@ -1,0 +1,18 @@
+* { /* Selecciona absolutamente todos los elementos de la página web */
+    padding: 0; /* Elimina cualquier espacio interno por defecto que tengan los elementos */
+    margin: 0; /* Elimina cualquier espacio externo (márgenes) por defecto */
+} /* Cierra la regla de reseteo global */
+
+body { /* Selecciona el cuerpo completo de la página */
+    background-color: #333; /* Pinta el fondo de la página de color gris oscuro */
+    display: flex; /* Activa el modo 'flexbox' para alinear elementos fácilmente */
+    justify-content: center; /* Centra el contenido (el juego) de forma horizontal */
+    align-items: center; /* Centra el contenido (el juego) de forma vertical */
+    height: 100vh; /* Hace que el cuerpo ocupe exactamente el 100% de la altura de tu pantalla */
+} /* Cierra la configuración del cuerpo */
+
+canvas { /* Selecciona específicamente el lienzo (área del juego) */
+    background: #eee; /* Pinta el fondo del juego de un color gris muy claro */
+    display: block; /* Comporta el lienzo como un bloque para evitar errores de espaciado */
+    border: 2px solid #000; /* Le dibuja un borde sólido negro de 2 píxeles alrededor al juego */
+} /* Cierra la configuración del lienzo */
